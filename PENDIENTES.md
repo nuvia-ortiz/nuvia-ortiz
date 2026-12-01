@@ -1,12 +1,10 @@
 # Pendientes — Perfil de GitHub
 
-Revisado el 23-nov-2026.
+Revisado el 1-dic-2026.
 
 ## Estado comprobado
-El README del perfil tiene 7 líneas: nombre, rol, tecnologías y correo.
+El README del perfil está en inglés: presentación, enlace a la web y al CV (inglés y español), zona horaria (UTC−4), tabla de proyectos con demos y archivos de Figma, aviso de que las demos de VetMa y Cafe Kit tardan en despertar, y tecnologías.
 
 ## Lo que falta
-1. **Enlace a la web portfolio** (https://nuvia-ortiz.github.io). Hoy no aparece en el perfil.
-2. **Proyectos destacados** con una línea cada uno y su demo: Snagkit, VetMa (sin código: repo privado) y Cafe Kit. También se pueden fijar (*pin*) en el perfil.
-3. **Enlace a LinkedIn**, cuando esté la URL.
-4. Opcional: una versión en inglés, porque la web y los repos están en inglés.
+1. **Enlace a LinkedIn**, cuando esté la URL.
+2. **Fijar (*pin*) en el perfil** Frameproof, Aldaba y Cafe Kit. Solo se puede hacer a mano desde github.com.
